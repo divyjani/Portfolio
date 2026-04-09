@@ -1,0 +1,71 @@
+{
+  "experience": [
+    {
+      "company": "Design Innovation Centre (DIC) - Hub, GTU",
+      "role": "AI Intern",
+      "duration": "Jan 2025 - Apr 2025",
+      "description": "Developed an ergonomic AI-based posture tracking system using IMU sensors for gym athletes, construction workers, and industrial use cases. Implemented real-time monitoring and feedback mechanisms with cloud integration. Conducted real-world testing to ensure scalability, reliability, and accurate posture risk detection."
+    },
+    {
+      "company": "Elite Tech",
+      "role": "Full Stack Developer Intern",
+      "duration": "Nov 2024 - Dec 2024",
+      "description": "Built responsive web interfaces using React.js and contributed to backend integration using Java-based technologies. Worked on multiple remote projects, improving frontend architecture and gaining hands-on experience in full stack development and project execution."
+    },
+    {
+      "company": "QSpiders - Software Testing Training Institute",
+      "role": "Full Stack Development with Java (Training)",
+      "duration": "Jun 2024 - Jul 2024",
+      "description": "Completed intensive training in full stack development covering Java, frontend technologies, and software development fundamentals. Built foundational skills in web application development and backend integration."
+    },
+    {
+      "company": "iMagic Solutions Pvt Ltd",
+      "role": "Software Engineering Intern",
+      "duration": "Nov 2025 - Jan 2026",
+      "description": "Implemented web scraping using Playwright to collect newspaper image data and stored structured results in MongoDB. Integrated Google Gemini LLM APIs to enable image-based news querying. Contributed to backend systems using FastAPI for scalable AI-driven applications."
+    }
+  ],
+  "skills": [
+    "AI/ML",
+    "Generative AI",
+    "Agentic AI",
+    "FastAPI",
+    "Redux.js",
+    "Express.js",
+    "Node.js",
+    "Tailwind CSS",
+    "Bootstrap",
+    "React.js",
+    "JavaScript",
+    "CSS",
+    "HTML",
+    "Django",
+    "Python",
+    "C",
+    "Java",
+    "MongoDB",
+    "PostgreSQL",
+    "Git",
+    "GitHub",
+    "Web Development"
+  ],
+  "projects": [
+    {
+      "name": "Lift Guardian – AI-Based Posture Monitoring System",
+      "description": "Designed and developed an AI-powered posture monitoring system using IMU sensors, cloud pipelines, and ML models to detect unsafe posture and provide real-time feedback for injury prevention."
+    },
+    {
+      "name": "TalentSync AI",
+      "description": "Built a GenAI-powered resume analyzer using NLP, LLMs, and FastAPI. Implemented ATS scoring with TF-IDF and cosine similarity, integrated PostgreSQL, and enabled automated resume optimization."
+    },
+    {
+      "name": "Medical AI Assistant Bot",
+      "description": "Developed a RAG-based document chatbot using LangChain, FastAPI, Pinecone, and LLMs to enable intelligent querying of medical PDFs with session-based chat history."
+    },
+    {
+      "name": "Aura Bags – E-Commerce Platform",
+      "description": "Created a full-stack e-commerce platform using React, Node.js, Express, and MongoDB with responsive UI and RESTful APIs for efficient product and user management."
+    }
+  ],
+  "certifications": []
+}
